@@ -1,0 +1,26 @@
+# Nothing from the game itself is ever committed. This repository is public.
+# Put your own copy's files in game-files/ and work outputs in work/.
+game-files/*
+!game-files/README.md
+work/
+
+# Belt and braces, in case a file lands somewhere else.
+*.apk
+*.apks
+*.xapk
+*.obb
+*.so
+*.dex
+*.dll
+*.assets
+*.resS
+*.resource
+*.bundle
+*.unity3d
+global-metadata.dat
+globalgamemanagers*
+*.gzf
+*.rep
+
+__pycache__/
+*.pyc
